@@ -12,6 +12,8 @@ import Payments from "../Admin/Payments"
 import Rate from "../Admin/Rate"
 import Promotion from "../Admin/Promotion"
 import Settings from "../Admin/Settings"
+import Reconciliation from "../Admin/Reconciliation"
+import Reports from "../Admin/Reports"
 
 export const router = createBrowserRouter([
     {
@@ -64,7 +66,8 @@ export const router = createBrowserRouter([
                 element: <Promotion/>
             },
             {
-                path: "reconciliation"
+                path: "reconciliation",
+                element: <Reconciliation/>
             },
             {
                 path: "security"
@@ -73,7 +76,8 @@ export const router = createBrowserRouter([
                 path : "notifications"
             }, 
             {
-                path : "reports"
+                path : "reports",
+                element: <Reports/>
             }, 
             {
                 path: "audit-log"

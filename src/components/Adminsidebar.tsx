@@ -19,7 +19,7 @@ import {
   ShieldCheck,
   ShoppingCart,
   Users,
-  Wallet,
+
   X,
 } from "lucide-react";
 import { NavLink, useNavigate } from "react-router-dom";
@@ -77,11 +77,7 @@ const navigation = [
         path: "/admin/escrow",
         icon: Scale,
       },
-      {
-        label: "Payments",
-        path: "/admin/payments",
-        icon: Wallet,
-      },
+    
     ],
   },
   {
